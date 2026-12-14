@@ -1,0 +1,19 @@
+{
+  "wallet": "CC5YQSN5B3JYNO64NN764B5GF5BAM77D4YUD3GL7PBI2YFGMXIK2ETMR",
+  "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "agent_identity": "swl-orbit-agent-testnet",
+  "routes": {
+    "/weather": {"price": 50000000, "pay_to": "GCHN2U326XOQ5YTENRG7CJN2LPABDRKUPYLRTI3ETQ37PKITS3E2VYBZ", "description": "Weather data", "data": {"city": "Nicosia", "forecast": "clear", "temp_c": 17}},
+    "/dataset": {"price": 100000000, "pay_to": "GCHN2U326XOQ5YTENRG7CJN2LPABDRKUPYLRTI3ETQ37PKITS3E2VYBZ", "description": "Market dataset", "data": {"rows": 3, "sample": [1.02, 0.98, 1.01]}},
+    "/analysis": {"price": 150000000, "pay_to": "GCHN2U326XOQ5YTENRG7CJN2LPABDRKUPYLRTI3ETQ37PKITS3E2VYBZ", "description": "Premium analysis", "data": {"analysis": "premium"}},
+    "/partner-feed": {"price": 50000000, "pay_to": "GAWB7HD57EFZGMNJET6BPF44ZOZ7MUGQ63N6IW6DRM5IZ4YM64SJ7HWA", "description": "Feed from an unapproved seller", "data": {"feed": "partner"}}
+  },
+  "steps": [
+    {"path": "/weather", "label": "within limits, allow-listed seller"},
+    {"path": "/analysis", "label": "price above the per-transaction limit"},
+    {"path": "/partner-feed", "label": "seller not on the allow-list"},
+    {"path": "/dataset", "label": "within limits"},
+    {"path": "/dataset", "label": "within limits, reaches the daily limit"},
+    {"path": "/weather", "label": "would pass the daily limit"}
+  ]
+}
