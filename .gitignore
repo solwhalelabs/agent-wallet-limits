@@ -7,3 +7,11 @@ target
 
 # Python
 __pycache__
+
+# Secrets, keys and local identity files (never commit)
+.env
+.env.*
+identity/
+*.key
+*.pem
+*.secret

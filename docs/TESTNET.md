@@ -1,6 +1,6 @@
 # Testnet deployments
 
-Network: Stellar **testnet** only. All deployments: 15 Dec 2026, 00:04 to 00:08 Cyprus time (UTC+2).
+Network: Stellar **testnet** only. All deployments: 15 Dec 2026, 00:03 to 00:08 Cyprus time (UTC+2).
 Token: native XLM Stellar Asset Contract `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`.
 Wasm hash (same code in all three): `aafe4db165ea32d37a7c72d6cfa00e0bba387e3906d59624798bb34a318aa5cd`.
 Limits at deploy: per transaction 10 XLM, per UTC day 25 XLM.
